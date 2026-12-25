@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+~$*
+_cek*
+img/kursus.png
+img/hadir.png
+img/tes.png
+img/evaluasi.png
+img/nilai.png

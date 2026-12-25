@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angkatan 4: menjalankan program pelatihan dari undangan sampai laporan</title>
+<meta name="description" content="Satu program pelatihan kepala regu di Moodle 4.5: tes awal dan akhir, daftar hadir, evaluasi, daftar kerja penyelenggara, dan usulan perbaikan. Data fiktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="merek" href="#hasil">Angkatan 4</a><nav aria-label="Bagian"><a href="#hasil">Hasil</a><a href="#moodle">Moodle</a><a href="#kerja">Daftar kerja</a><a href="#peserta">Peserta</a><a href="#berkas">Berkas</a></nav></header>
+<main>
+<section id="hasil" class="atas">
+  <div><h1>Nilai naik dari 46 ke 79. Satu topik tidak bergerak.</h1>
+  <p class="lead">Program tujuh minggu untuk 30 calon kepala regu fiktif, saya bangun dan jalankan penuh di Moodle: tes awal, daftar hadir, tugas, tes akhir, evaluasi, sampai penerapan di tempat kerja.</p>
+  <p>Setelah kelas, 11 dari 30 peserta menjawab benar soal membagi tugas, sama seperti sebelum kelas. Laporan butir soal di Moodle juga menunjukkan peserta terbaik justru sering salah di soal ini. Jadi soalnya perlu ditinjau dulu, baru sesinya dirancang ulang.</p></div>
+  <figure><figcaption>Peserta yang menjawab benar, dari 30</figcaption><div id="topik"></div></figure>
+</section>
+<section class="dua">
+  <div><h2>Bukti penerapan lebih sering masuk bila atasannya ikut pengarahan</h2><p>Sebulan setelah kelas, 15 dari 16 peserta yang atasannya ikut pengarahan mengirim bukti penerapan. Dari kelompok lain hanya 5 dari 14.</p><p>Usulan untuk angkatan 5: pengarahan atasan menjadi syarat pendaftaran. Tidak ada biaya tambahan selain satu jam pertemuan daring.</p></div>
+  <div id="bukti"></div>
+</section>
+<section id="moodle">
+  <h2>Kursusnya benar-benar berjalan di Moodle 4.5</h2>
+  <p class="lead">Dipasang di komputer sendiri dengan MariaDB dan PHP. Peserta dan jawabannya fiktif, tetapi kursus, bank soal, daftar hadir, dan laporannya bisa dipulihkan dari berkas cadangan.</p>
+  <div class="pilih" role="group" aria-label="Tampilan Moodle"></div>
+  <figure class="layar"><img id="layar" alt=""><figcaption id="ket"></figcaption></figure>
+</section>
+<section id="kerja">
+  <h2>Dua puluh delapan pekerjaan, dihitung mundur dari hari pertama kelas</h2>
+  <p class="lead">Titik kosong adalah batas waktu, titik penuh adalah hari selesainya. Empat pekerjaan terlambat satu sampai dua hari, dan laporan akhir belum selesai pada tanggal laporan.</p>
+  <div class="gulir"><div id="garis"></div></div>
+</section>
+<section id="peserta">
+  <h2>Tujuh belas dari 30 peserta lulus</h2>
+  <p class="lead">Syaratnya hadir minimal 7 dari 8 sesi, nilai tes akhir minimal 70, serta rencana aksi dan bukti penerapan masuk.</p>
+  <div class="gulir"><table id="tabel"></table></div>
+</section>
+<section id="berkas" class="dua atas2">
+  <div><h2>Berkas</h2><ul><li><a href="files/buku-kerja-program.xlsx">Buku kerja penyelenggara</a>: linimasa, susunan acara, kelulusan, evaluasi, anggaran, 488 rumus</li><li><a href="files/kursus-kepala-regu.mbz">Cadangan kursus Moodle</a>, bisa dipulihkan di Moodle 4.5 atau lebih baru</li><li><a href="moodle/bank-soal.gift">Bank soal situasi</a> dalam format GIFT</li><li><a href="https://github.com/lesaullianachmadargito/learning-programme-desk">Kode sumber</a>: pembuat kursus PHP, laporan SQL, buku kerja Python</li></ul></div>
+  <div><h2>Batasannya</h2><p>Perusahaan, peserta, dan jawaban dibuat dengan simulasi, sehingga angka kenaikan nilai tidak membuktikan mutu materi. Yang ditunjukkan di sini adalah cara menyiapkan program, memeriksa datanya, dan memilih perbaikan.</p><p>Tes awal dan tes akhir memakai soal yang sama. Sebagian kenaikan bisa berasal dari ingatan, jadi angkatan berikutnya sebaiknya memakai dua paket soal.</p><p>Les' Aullian Achmad Argito, Desember 2026. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a></p></div>
+</section>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

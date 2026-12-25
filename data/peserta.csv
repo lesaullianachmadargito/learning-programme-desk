@@ -1,0 +1,31 @@
+id,nama,unit,regu,atasan_ikut
+P01,Arif Yulianto,Karsa Logistik,Regu 1,Ya
+P02,Bayu Prasetya,Karsa Komponen,Regu 1,Ya
+P03,Citra Safitri,Karsa Pangan,Regu 1,Ya
+P04,Damar Hidayat,Karsa Alat Berat,Regu 1,Ya
+P05,Eka Utami,Karsa Jasa,Regu 1,Ya
+P06,Fajar Halim,Karsa Kebun,Regu 1,Ya
+P07,Gita Nugraha,Karsa Logistik,Regu 2,Ya
+P08,Hendra Handayani,Karsa Komponen,Regu 2,Ya
+P09,Intan Anggraini,Karsa Pangan,Regu 2,Tidak
+P10,Jaya Wibowo,Karsa Alat Berat,Regu 2,Tidak
+P11,Kirana Santoso,Karsa Jasa,Regu 2,Tidak
+P12,Laras Permata,Karsa Kebun,Regu 2,Tidak
+P13,Mega Kurnia,Karsa Logistik,Regu 3,Tidak
+P14,Naufal Saputra,Karsa Komponen,Regu 3,Tidak
+P15,Oki Puspita,Karsa Pangan,Regu 3,Tidak
+P16,Putri Cahyono,Karsa Alat Berat,Regu 3,Ya
+P17,Rani Siregar,Karsa Jasa,Regu 3,Ya
+P18,Satria Hakim,Karsa Kebun,Regu 3,Ya
+P19,Tiara Rahayu,Karsa Logistik,Regu 4,Ya
+P20,Umar Lestari,Karsa Komponen,Regu 4,Ya
+P21,Vina Ramadhan,Karsa Pangan,Regu 4,Ya
+P22,Wahyu Astuti,Karsa Alat Berat,Regu 4,Ya
+P23,Yoga Firmansyah,Karsa Jasa,Regu 4,Ya
+P24,Zahra Oktavia,Karsa Kebun,Regu 4,Tidak
+P25,Anisa Setiawan,Karsa Logistik,Regu 5,Tidak
+P26,Bagas Gunawan,Karsa Komponen,Regu 5,Tidak
+P27,Dewi Maharani,Karsa Pangan,Regu 5,Tidak
+P28,Farhan Melati,Karsa Alat Berat,Regu 5,Tidak
+P29,Galih Pratama,Karsa Jasa,Regu 5,Tidak
+P30,Hana Wijaya,Karsa Kebun,Regu 5,Tidak

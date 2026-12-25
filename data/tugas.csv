@@ -1,0 +1,74 @@
+id,tugas,dikirim,batas,tepat_waktu,nilai
+P01,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P02,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P04,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P05,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P06,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P07,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P08,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P09,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P11,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P12,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P13,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P14,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P15,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P16,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P17,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P18,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P19,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P21,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P22,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P24,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P25,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P26,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P27,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P28,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P29,Tugas kasus dari regu sendiri,2026-10-08,2026-10-09,Ya,
+P01,Rencana aksi 30 hari,2026-10-20,2026-10-19,Tidak,
+P02,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P03,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P04,Rencana aksi 30 hari,2026-10-14,2026-10-19,Ya,
+P05,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P06,Rencana aksi 30 hari,2026-10-20,2026-10-19,Tidak,
+P07,Rencana aksi 30 hari,2026-10-20,2026-10-19,Tidak,
+P08,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P10,Rencana aksi 30 hari,2026-10-17,2026-10-19,Ya,
+P11,Rencana aksi 30 hari,2026-10-19,2026-10-19,Tidak,
+P12,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P13,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P14,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P15,Rencana aksi 30 hari,2026-10-14,2026-10-19,Ya,
+P16,Rencana aksi 30 hari,2026-10-14,2026-10-19,Ya,
+P17,Rencana aksi 30 hari,2026-10-20,2026-10-19,Tidak,
+P18,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P19,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P20,Rencana aksi 30 hari,2026-10-19,2026-10-19,Tidak,
+P21,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P22,Rencana aksi 30 hari,2026-10-20,2026-10-19,Tidak,
+P23,Rencana aksi 30 hari,2026-10-17,2026-10-19,Ya,
+P24,Rencana aksi 30 hari,2026-10-16,2026-10-19,Ya,
+P25,Rencana aksi 30 hari,2026-10-17,2026-10-19,Ya,
+P26,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P27,Rencana aksi 30 hari,2026-10-18,2026-10-19,Ya,
+P28,Rencana aksi 30 hari,2026-10-19,2026-10-19,Tidak,
+P29,Rencana aksi 30 hari,2026-10-19,2026-10-19,Tidak,
+P01,Bukti penerapan,2026-11-10,2026-11-13,Ya,75
+P03,Bukti penerapan,2026-11-12,2026-11-13,Ya,80
+P04,Bukti penerapan,2026-11-10,2026-11-13,Ya,80
+P05,Bukti penerapan,2026-11-14,2026-11-13,Tidak,80
+P06,Bukti penerapan,2026-11-16,2026-11-13,Tidak,80
+P07,Bukti penerapan,2026-11-12,2026-11-13,Ya,85
+P08,Bukti penerapan,2026-11-10,2026-11-13,Ya,70
+P13,Bukti penerapan,2026-11-09,2026-11-13,Ya,75
+P14,Bukti penerapan,2026-11-13,2026-11-13,Ya,85
+P16,Bukti penerapan,2026-11-09,2026-11-13,Ya,85
+P17,Bukti penerapan,2026-11-12,2026-11-13,Ya,80
+P18,Bukti penerapan,2026-11-07,2026-11-13,Ya,70
+P19,Bukti penerapan,2026-11-15,2026-11-13,Tidak,80
+P20,Bukti penerapan,2026-11-13,2026-11-13,Ya,80
+P21,Bukti penerapan,2026-11-08,2026-11-13,Ya,80
+P22,Bukti penerapan,2026-11-17,2026-11-13,Tidak,70
+P23,Bukti penerapan,2026-11-13,2026-11-13,Ya,90
+P24,Bukti penerapan,2026-11-15,2026-11-13,Tidak,80
+P26,Bukti penerapan,2026-11-10,2026-11-13,Ya,75
+P27,Bukti penerapan,2026-11-14,2026-11-13,Tidak,75

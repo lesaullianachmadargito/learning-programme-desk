@@ -1,0 +1,72 @@
+// Bank soal situasi untuk calon kepala regu. Sepuluh topik, satu jawaban benar.
+$CATEGORY: Kepala Regu Siap Memimpin
+
+::01 Membuka giliran kerja::Giliran kerja mulai pukul 07.00. Dua anggota masih memakai alat pelindung, tiga sudah menunggu. Kemarin ada satu produk salah label. Apa yang paling tepat Anda lakukan lebih dulu?{
+=Mengumpulkan semua anggota, membahas kejadian kemarin, lalu membagi tugas hari ini dalam lima menit
+~Meminta tiga anggota yang siap untuk langsung bekerja agar target tidak tertunda
+~Menempel catatan kejadian kemarin di papan dan mempersilakan anggota membacanya sendiri
+~Menunggu bagian mutu menjelaskan kejadian kemarin sebelum memulai pekerjaan
+}
+
+::02 Membagi tugas::Anda biasa mengisi laporan harian sendiri karena hasilnya lebih rapi. Seorang anggota ingin belajar. Bagaimana cara menyerahkan tugas itu?{
+=Menjelaskan hasil yang diharapkan dan batas waktunya, membiarkan ia mengerjakan, lalu memeriksa pada waktu yang disepakati
+~Menyerahkan formulirnya dan meminta ia bertanya bila bingung
+~Mengerjakan bersama setiap hari sampai hasilnya sama persis dengan buatan Anda
+~Menyerahkan bagian yang mudah dan tetap mengerjakan sisanya sendiri tanpa memberi tahu
+}
+
+::03 Memberi umpan balik::Seorang anggota sudah tiga kali terlambat menyerahkan catatan mesin. Kalimat mana yang paling membantu ia berubah?{
+=Catatan mesin tanggal 5, 6, dan 8 masuk setelah pukul 16.00 sehingga perawatan tertunda. Apa yang membuatnya terlambat?
+~Kamu kurang disiplin. Tolong lebih bertanggung jawab
+~Saya tahu kamu sibuk, tetapi usahakan lebih cepat ya
+~Anggota lain bisa tepat waktu, mengapa kamu tidak?
+}
+
+::04 Menegur soal keselamatan::Anda melihat anggota paling senior melepas pelindung mesin supaya pekerjaan lebih cepat. Target hari itu hampir tercapai. Apa tindakan pertama Anda?{
+=Menghentikan mesin dengan aman, memasang kembali pelindungnya, lalu menanyakan alasannya
+~Mencatat pelanggaran dan membahasnya pada rapat mingguan
+~Membiarkannya sampai target tercapai karena ia sudah berpengalaman
+~Memintanya berhati-hati lalu melaporkan kepada bagian keselamatan
+}
+
+::05 Menengahi perselisihan::Dua anggota saling menyalahkan soal area kerja yang kotor saat pergantian giliran. Apa langkah yang paling adil?{
+=Mendengar keduanya di tempat kejadian, lalu menyepakati siapa membersihkan apa sebelum pergantian
+~Memindahkan salah satu ke giliran lain agar tidak bertemu
+~Membersihkan area itu sendiri supaya masalah cepat selesai
+~Memberi teguran yang sama kepada keduanya tanpa membahas penyebabnya
+}
+
+::06 Membaca angka harian::Rata-rata hasil minggu ini 98 persen dari target. Angka hariannya 110, 108, 107, 85, dan 80 persen. Apa kesimpulan yang tepat?{
+=Hasil turun pada dua hari terakhir dan perlu diperiksa sekarang, walaupun rata-ratanya terlihat baik
+~Target hampir tercapai sehingga tidak perlu tindakan
+~Target harian perlu diturunkan supaya angkanya stabil
+~Anggota sudah lelah dan perlu diliburkan
+}
+
+::07 Mencari penyebab::Kemasan bocor muncul lagi setelah operator diminta lebih teliti. Apa yang seharusnya dilakukan berikutnya?{
+=Memeriksa kapan, di mesin mana, dan pada bahan apa bocor terjadi sebelum menentukan perbaikan
+~Mengingatkan operator sekali lagi dengan lebih tegas
+~Menambah satu petugas pemeriksa di akhir lini
+~Mengganti semua kemasan dengan bahan yang lebih tebal
+}
+
+::08 Melatih anggota baru::Anggota baru mulai bekerja hari ini di mesin yang belum pernah ia pakai. Urutan mana yang paling aman dan cepat?{
+=Menunjukkan caranya, meminta ia melakukan sambil menjelaskan, lalu memeriksa hasilnya secara berkala
+~Memberikan buku petunjuk dan memintanya bertanya kepada siapa saja
+~Memintanya memperhatikan anggota lain selama seminggu
+~Membiarkannya mencoba sendiri agar cepat terbiasa
+}
+
+::09 Melapor kepada atasan::Mesin berhenti dan kemungkinan pesanan terlambat dua jam. Laporan mana yang paling berguna bagi atasan?{
+=Mesin 3 berhenti sejak 10.15, teknisi sudah bekerja, pesanan A bisa terlambat dua jam, saya usul memakai mesin 2 dan perlu persetujuan Anda
+~Mesin 3 bermasalah lagi, mohon bantuannya
+~Mesin 3 berhenti, tetapi sedang kami usahakan
+~Pesanan A akan terlambat karena mesin lama belum diganti
+}
+
+::10 Menjaga perbaikan::Cara kerja baru berhasil menurunkan salah label selama dua minggu, lalu angkanya naik lagi. Apa yang paling mungkin terlewat?{
+=Cara baru belum ditulis sebagai standar, belum dilatihkan ke semua giliran, dan belum ada jadwal pengecekan
+~Anggota belum diberi hadiah atas keberhasilannya
+~Cara barunya memang tidak tepat dan harus diganti
+~Bagian mutu belum menambah jumlah pemeriksaan
+}

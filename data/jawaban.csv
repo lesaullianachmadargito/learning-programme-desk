@@ -1,0 +1,601 @@
+id,tes,nomor,topik,benar
+P01,Tes awal,01,Membuka giliran kerja,1
+P01,Tes awal,02,Membagi tugas,1
+P01,Tes awal,03,Memberi umpan balik,0
+P01,Tes awal,04,Menegur soal keselamatan,1
+P01,Tes awal,05,Menengahi perselisihan,1
+P01,Tes awal,06,Membaca angka harian,1
+P01,Tes awal,07,Mencari penyebab,0
+P01,Tes awal,08,Melatih anggota baru,1
+P01,Tes awal,09,Melapor kepada atasan,0
+P01,Tes awal,10,Menjaga perbaikan,0
+P02,Tes awal,01,Membuka giliran kerja,0
+P02,Tes awal,02,Membagi tugas,0
+P02,Tes awal,03,Memberi umpan balik,1
+P02,Tes awal,04,Menegur soal keselamatan,1
+P02,Tes awal,05,Menengahi perselisihan,0
+P02,Tes awal,06,Membaca angka harian,0
+P02,Tes awal,07,Mencari penyebab,1
+P02,Tes awal,08,Melatih anggota baru,1
+P02,Tes awal,09,Melapor kepada atasan,1
+P02,Tes awal,10,Menjaga perbaikan,1
+P03,Tes awal,01,Membuka giliran kerja,0
+P03,Tes awal,02,Membagi tugas,0
+P03,Tes awal,03,Memberi umpan balik,1
+P03,Tes awal,04,Menegur soal keselamatan,0
+P03,Tes awal,05,Menengahi perselisihan,1
+P03,Tes awal,06,Membaca angka harian,0
+P03,Tes awal,07,Mencari penyebab,0
+P03,Tes awal,08,Melatih anggota baru,0
+P03,Tes awal,09,Melapor kepada atasan,0
+P03,Tes awal,10,Menjaga perbaikan,1
+P04,Tes awal,01,Membuka giliran kerja,0
+P04,Tes awal,02,Membagi tugas,0
+P04,Tes awal,03,Memberi umpan balik,1
+P04,Tes awal,04,Menegur soal keselamatan,1
+P04,Tes awal,05,Menengahi perselisihan,1
+P04,Tes awal,06,Membaca angka harian,1
+P04,Tes awal,07,Mencari penyebab,1
+P04,Tes awal,08,Melatih anggota baru,0
+P04,Tes awal,09,Melapor kepada atasan,1
+P04,Tes awal,10,Menjaga perbaikan,0
+P05,Tes awal,01,Membuka giliran kerja,0
+P05,Tes awal,02,Membagi tugas,1
+P05,Tes awal,03,Memberi umpan balik,0
+P05,Tes awal,04,Menegur soal keselamatan,0
+P05,Tes awal,05,Menengahi perselisihan,0
+P05,Tes awal,06,Membaca angka harian,0
+P05,Tes awal,07,Mencari penyebab,1
+P05,Tes awal,08,Melatih anggota baru,1
+P05,Tes awal,09,Melapor kepada atasan,1
+P05,Tes awal,10,Menjaga perbaikan,1
+P06,Tes awal,01,Membuka giliran kerja,0
+P06,Tes awal,02,Membagi tugas,1
+P06,Tes awal,03,Memberi umpan balik,0
+P06,Tes awal,04,Menegur soal keselamatan,0
+P06,Tes awal,05,Menengahi perselisihan,1
+P06,Tes awal,06,Membaca angka harian,0
+P06,Tes awal,07,Mencari penyebab,1
+P06,Tes awal,08,Melatih anggota baru,1
+P06,Tes awal,09,Melapor kepada atasan,0
+P06,Tes awal,10,Menjaga perbaikan,1
+P07,Tes awal,01,Membuka giliran kerja,1
+P07,Tes awal,02,Membagi tugas,1
+P07,Tes awal,03,Memberi umpan balik,0
+P07,Tes awal,04,Menegur soal keselamatan,1
+P07,Tes awal,05,Menengahi perselisihan,0
+P07,Tes awal,06,Membaca angka harian,1
+P07,Tes awal,07,Mencari penyebab,0
+P07,Tes awal,08,Melatih anggota baru,1
+P07,Tes awal,09,Melapor kepada atasan,0
+P07,Tes awal,10,Menjaga perbaikan,0
+P08,Tes awal,01,Membuka giliran kerja,0
+P08,Tes awal,02,Membagi tugas,0
+P08,Tes awal,03,Memberi umpan balik,0
+P08,Tes awal,04,Menegur soal keselamatan,1
+P08,Tes awal,05,Menengahi perselisihan,1
+P08,Tes awal,06,Membaca angka harian,1
+P08,Tes awal,07,Mencari penyebab,0
+P08,Tes awal,08,Melatih anggota baru,1
+P08,Tes awal,09,Melapor kepada atasan,0
+P08,Tes awal,10,Menjaga perbaikan,0
+P09,Tes awal,01,Membuka giliran kerja,0
+P09,Tes awal,02,Membagi tugas,0
+P09,Tes awal,03,Memberi umpan balik,1
+P09,Tes awal,04,Menegur soal keselamatan,1
+P09,Tes awal,05,Menengahi perselisihan,0
+P09,Tes awal,06,Membaca angka harian,1
+P09,Tes awal,07,Mencari penyebab,1
+P09,Tes awal,08,Melatih anggota baru,1
+P09,Tes awal,09,Melapor kepada atasan,0
+P09,Tes awal,10,Menjaga perbaikan,0
+P10,Tes awal,01,Membuka giliran kerja,1
+P10,Tes awal,02,Membagi tugas,0
+P10,Tes awal,03,Memberi umpan balik,0
+P10,Tes awal,04,Menegur soal keselamatan,1
+P10,Tes awal,05,Menengahi perselisihan,0
+P10,Tes awal,06,Membaca angka harian,0
+P10,Tes awal,07,Mencari penyebab,0
+P10,Tes awal,08,Melatih anggota baru,1
+P10,Tes awal,09,Melapor kepada atasan,0
+P10,Tes awal,10,Menjaga perbaikan,0
+P11,Tes awal,01,Membuka giliran kerja,0
+P11,Tes awal,02,Membagi tugas,0
+P11,Tes awal,03,Memberi umpan balik,0
+P11,Tes awal,04,Menegur soal keselamatan,1
+P11,Tes awal,05,Menengahi perselisihan,1
+P11,Tes awal,06,Membaca angka harian,0
+P11,Tes awal,07,Mencari penyebab,0
+P11,Tes awal,08,Melatih anggota baru,1
+P11,Tes awal,09,Melapor kepada atasan,0
+P11,Tes awal,10,Menjaga perbaikan,1
+P12,Tes awal,01,Membuka giliran kerja,1
+P12,Tes awal,02,Membagi tugas,1
+P12,Tes awal,03,Memberi umpan balik,1
+P12,Tes awal,04,Menegur soal keselamatan,1
+P12,Tes awal,05,Menengahi perselisihan,1
+P12,Tes awal,06,Membaca angka harian,0
+P12,Tes awal,07,Mencari penyebab,1
+P12,Tes awal,08,Melatih anggota baru,1
+P12,Tes awal,09,Melapor kepada atasan,1
+P12,Tes awal,10,Menjaga perbaikan,0
+P13,Tes awal,01,Membuka giliran kerja,0
+P13,Tes awal,02,Membagi tugas,0
+P13,Tes awal,03,Memberi umpan balik,0
+P13,Tes awal,04,Menegur soal keselamatan,0
+P13,Tes awal,05,Menengahi perselisihan,0
+P13,Tes awal,06,Membaca angka harian,0
+P13,Tes awal,07,Mencari penyebab,0
+P13,Tes awal,08,Melatih anggota baru,1
+P13,Tes awal,09,Melapor kepada atasan,1
+P13,Tes awal,10,Menjaga perbaikan,0
+P14,Tes awal,01,Membuka giliran kerja,0
+P14,Tes awal,02,Membagi tugas,1
+P14,Tes awal,03,Memberi umpan balik,0
+P14,Tes awal,04,Menegur soal keselamatan,0
+P14,Tes awal,05,Menengahi perselisihan,0
+P14,Tes awal,06,Membaca angka harian,0
+P14,Tes awal,07,Mencari penyebab,0
+P14,Tes awal,08,Melatih anggota baru,0
+P14,Tes awal,09,Melapor kepada atasan,0
+P14,Tes awal,10,Menjaga perbaikan,1
+P15,Tes awal,01,Membuka giliran kerja,0
+P15,Tes awal,02,Membagi tugas,0
+P15,Tes awal,03,Memberi umpan balik,1
+P15,Tes awal,04,Menegur soal keselamatan,1
+P15,Tes awal,05,Menengahi perselisihan,1
+P15,Tes awal,06,Membaca angka harian,1
+P15,Tes awal,07,Mencari penyebab,0
+P15,Tes awal,08,Melatih anggota baru,0
+P15,Tes awal,09,Melapor kepada atasan,1
+P15,Tes awal,10,Menjaga perbaikan,1
+P16,Tes awal,01,Membuka giliran kerja,1
+P16,Tes awal,02,Membagi tugas,0
+P16,Tes awal,03,Memberi umpan balik,0
+P16,Tes awal,04,Menegur soal keselamatan,1
+P16,Tes awal,05,Menengahi perselisihan,0
+P16,Tes awal,06,Membaca angka harian,0
+P16,Tes awal,07,Mencari penyebab,1
+P16,Tes awal,08,Melatih anggota baru,1
+P16,Tes awal,09,Melapor kepada atasan,1
+P16,Tes awal,10,Menjaga perbaikan,0
+P17,Tes awal,01,Membuka giliran kerja,0
+P17,Tes awal,02,Membagi tugas,0
+P17,Tes awal,03,Memberi umpan balik,1
+P17,Tes awal,04,Menegur soal keselamatan,1
+P17,Tes awal,05,Menengahi perselisihan,1
+P17,Tes awal,06,Membaca angka harian,1
+P17,Tes awal,07,Mencari penyebab,0
+P17,Tes awal,08,Melatih anggota baru,0
+P17,Tes awal,09,Melapor kepada atasan,0
+P17,Tes awal,10,Menjaga perbaikan,1
+P18,Tes awal,01,Membuka giliran kerja,1
+P18,Tes awal,02,Membagi tugas,0
+P18,Tes awal,03,Memberi umpan balik,1
+P18,Tes awal,04,Menegur soal keselamatan,1
+P18,Tes awal,05,Menengahi perselisihan,1
+P18,Tes awal,06,Membaca angka harian,0
+P18,Tes awal,07,Mencari penyebab,1
+P18,Tes awal,08,Melatih anggota baru,0
+P18,Tes awal,09,Melapor kepada atasan,1
+P18,Tes awal,10,Menjaga perbaikan,0
+P19,Tes awal,01,Membuka giliran kerja,0
+P19,Tes awal,02,Membagi tugas,0
+P19,Tes awal,03,Memberi umpan balik,0
+P19,Tes awal,04,Menegur soal keselamatan,0
+P19,Tes awal,05,Menengahi perselisihan,1
+P19,Tes awal,06,Membaca angka harian,1
+P19,Tes awal,07,Mencari penyebab,1
+P19,Tes awal,08,Melatih anggota baru,0
+P19,Tes awal,09,Melapor kepada atasan,0
+P19,Tes awal,10,Menjaga perbaikan,1
+P20,Tes awal,01,Membuka giliran kerja,1
+P20,Tes awal,02,Membagi tugas,1
+P20,Tes awal,03,Memberi umpan balik,0
+P20,Tes awal,04,Menegur soal keselamatan,1
+P20,Tes awal,05,Menengahi perselisihan,1
+P20,Tes awal,06,Membaca angka harian,0
+P20,Tes awal,07,Mencari penyebab,1
+P20,Tes awal,08,Melatih anggota baru,0
+P20,Tes awal,09,Melapor kepada atasan,0
+P20,Tes awal,10,Menjaga perbaikan,0
+P21,Tes awal,01,Membuka giliran kerja,0
+P21,Tes awal,02,Membagi tugas,0
+P21,Tes awal,03,Memberi umpan balik,1
+P21,Tes awal,04,Menegur soal keselamatan,1
+P21,Tes awal,05,Menengahi perselisihan,1
+P21,Tes awal,06,Membaca angka harian,0
+P21,Tes awal,07,Mencari penyebab,1
+P21,Tes awal,08,Melatih anggota baru,1
+P21,Tes awal,09,Melapor kepada atasan,1
+P21,Tes awal,10,Menjaga perbaikan,0
+P22,Tes awal,01,Membuka giliran kerja,1
+P22,Tes awal,02,Membagi tugas,1
+P22,Tes awal,03,Memberi umpan balik,0
+P22,Tes awal,04,Menegur soal keselamatan,1
+P22,Tes awal,05,Menengahi perselisihan,1
+P22,Tes awal,06,Membaca angka harian,0
+P22,Tes awal,07,Mencari penyebab,1
+P22,Tes awal,08,Melatih anggota baru,0
+P22,Tes awal,09,Melapor kepada atasan,0
+P22,Tes awal,10,Menjaga perbaikan,0
+P23,Tes awal,01,Membuka giliran kerja,1
+P23,Tes awal,02,Membagi tugas,0
+P23,Tes awal,03,Memberi umpan balik,0
+P23,Tes awal,04,Menegur soal keselamatan,1
+P23,Tes awal,05,Menengahi perselisihan,1
+P23,Tes awal,06,Membaca angka harian,1
+P23,Tes awal,07,Mencari penyebab,0
+P23,Tes awal,08,Melatih anggota baru,1
+P23,Tes awal,09,Melapor kepada atasan,0
+P23,Tes awal,10,Menjaga perbaikan,1
+P24,Tes awal,01,Membuka giliran kerja,1
+P24,Tes awal,02,Membagi tugas,1
+P24,Tes awal,03,Memberi umpan balik,1
+P24,Tes awal,04,Menegur soal keselamatan,1
+P24,Tes awal,05,Menengahi perselisihan,0
+P24,Tes awal,06,Membaca angka harian,0
+P24,Tes awal,07,Mencari penyebab,0
+P24,Tes awal,08,Melatih anggota baru,1
+P24,Tes awal,09,Melapor kepada atasan,0
+P24,Tes awal,10,Menjaga perbaikan,0
+P25,Tes awal,01,Membuka giliran kerja,0
+P25,Tes awal,02,Membagi tugas,0
+P25,Tes awal,03,Memberi umpan balik,0
+P25,Tes awal,04,Menegur soal keselamatan,0
+P25,Tes awal,05,Menengahi perselisihan,1
+P25,Tes awal,06,Membaca angka harian,1
+P25,Tes awal,07,Mencari penyebab,0
+P25,Tes awal,08,Melatih anggota baru,1
+P25,Tes awal,09,Melapor kepada atasan,0
+P25,Tes awal,10,Menjaga perbaikan,0
+P26,Tes awal,01,Membuka giliran kerja,1
+P26,Tes awal,02,Membagi tugas,1
+P26,Tes awal,03,Memberi umpan balik,1
+P26,Tes awal,04,Menegur soal keselamatan,0
+P26,Tes awal,05,Menengahi perselisihan,0
+P26,Tes awal,06,Membaca angka harian,1
+P26,Tes awal,07,Mencari penyebab,0
+P26,Tes awal,08,Melatih anggota baru,0
+P26,Tes awal,09,Melapor kepada atasan,1
+P26,Tes awal,10,Menjaga perbaikan,0
+P27,Tes awal,01,Membuka giliran kerja,0
+P27,Tes awal,02,Membagi tugas,1
+P27,Tes awal,03,Memberi umpan balik,0
+P27,Tes awal,04,Menegur soal keselamatan,0
+P27,Tes awal,05,Menengahi perselisihan,0
+P27,Tes awal,06,Membaca angka harian,0
+P27,Tes awal,07,Mencari penyebab,0
+P27,Tes awal,08,Melatih anggota baru,0
+P27,Tes awal,09,Melapor kepada atasan,0
+P27,Tes awal,10,Menjaga perbaikan,1
+P28,Tes awal,01,Membuka giliran kerja,1
+P28,Tes awal,02,Membagi tugas,0
+P28,Tes awal,03,Memberi umpan balik,0
+P28,Tes awal,04,Menegur soal keselamatan,1
+P28,Tes awal,05,Menengahi perselisihan,0
+P28,Tes awal,06,Membaca angka harian,0
+P28,Tes awal,07,Mencari penyebab,0
+P28,Tes awal,08,Melatih anggota baru,0
+P28,Tes awal,09,Melapor kepada atasan,1
+P28,Tes awal,10,Menjaga perbaikan,1
+P29,Tes awal,01,Membuka giliran kerja,1
+P29,Tes awal,02,Membagi tugas,0
+P29,Tes awal,03,Memberi umpan balik,1
+P29,Tes awal,04,Menegur soal keselamatan,0
+P29,Tes awal,05,Menengahi perselisihan,0
+P29,Tes awal,06,Membaca angka harian,1
+P29,Tes awal,07,Mencari penyebab,0
+P29,Tes awal,08,Melatih anggota baru,0
+P29,Tes awal,09,Melapor kepada atasan,1
+P29,Tes awal,10,Menjaga perbaikan,0
+P30,Tes awal,01,Membuka giliran kerja,1
+P30,Tes awal,02,Membagi tugas,0
+P30,Tes awal,03,Memberi umpan balik,0
+P30,Tes awal,04,Menegur soal keselamatan,0
+P30,Tes awal,05,Menengahi perselisihan,0
+P30,Tes awal,06,Membaca angka harian,0
+P30,Tes awal,07,Mencari penyebab,1
+P30,Tes awal,08,Melatih anggota baru,1
+P30,Tes awal,09,Melapor kepada atasan,1
+P30,Tes awal,10,Menjaga perbaikan,0
+P01,Tes akhir,01,Membuka giliran kerja,1
+P01,Tes akhir,02,Membagi tugas,0
+P01,Tes akhir,03,Memberi umpan balik,1
+P01,Tes akhir,04,Menegur soal keselamatan,1
+P01,Tes akhir,05,Menengahi perselisihan,1
+P01,Tes akhir,06,Membaca angka harian,1
+P01,Tes akhir,07,Mencari penyebab,1
+P01,Tes akhir,08,Melatih anggota baru,1
+P01,Tes akhir,09,Melapor kepada atasan,1
+P01,Tes akhir,10,Menjaga perbaikan,1
+P02,Tes akhir,01,Membuka giliran kerja,1
+P02,Tes akhir,02,Membagi tugas,0
+P02,Tes akhir,03,Memberi umpan balik,1
+P02,Tes akhir,04,Menegur soal keselamatan,1
+P02,Tes akhir,05,Menengahi perselisihan,1
+P02,Tes akhir,06,Membaca angka harian,1
+P02,Tes akhir,07,Mencari penyebab,1
+P02,Tes akhir,08,Melatih anggota baru,1
+P02,Tes akhir,09,Melapor kepada atasan,1
+P02,Tes akhir,10,Menjaga perbaikan,1
+P03,Tes akhir,01,Membuka giliran kerja,1
+P03,Tes akhir,02,Membagi tugas,1
+P03,Tes akhir,03,Memberi umpan balik,1
+P03,Tes akhir,04,Menegur soal keselamatan,1
+P03,Tes akhir,05,Menengahi perselisihan,1
+P03,Tes akhir,06,Membaca angka harian,1
+P03,Tes akhir,07,Mencari penyebab,1
+P03,Tes akhir,08,Melatih anggota baru,1
+P03,Tes akhir,09,Melapor kepada atasan,1
+P03,Tes akhir,10,Menjaga perbaikan,0
+P04,Tes akhir,01,Membuka giliran kerja,1
+P04,Tes akhir,02,Membagi tugas,0
+P04,Tes akhir,03,Memberi umpan balik,1
+P04,Tes akhir,04,Menegur soal keselamatan,1
+P04,Tes akhir,05,Menengahi perselisihan,1
+P04,Tes akhir,06,Membaca angka harian,1
+P04,Tes akhir,07,Mencari penyebab,1
+P04,Tes akhir,08,Melatih anggota baru,1
+P04,Tes akhir,09,Melapor kepada atasan,1
+P04,Tes akhir,10,Menjaga perbaikan,0
+P05,Tes akhir,01,Membuka giliran kerja,1
+P05,Tes akhir,02,Membagi tugas,0
+P05,Tes akhir,03,Memberi umpan balik,1
+P05,Tes akhir,04,Menegur soal keselamatan,1
+P05,Tes akhir,05,Menengahi perselisihan,1
+P05,Tes akhir,06,Membaca angka harian,1
+P05,Tes akhir,07,Mencari penyebab,1
+P05,Tes akhir,08,Melatih anggota baru,1
+P05,Tes akhir,09,Melapor kepada atasan,1
+P05,Tes akhir,10,Menjaga perbaikan,0
+P06,Tes akhir,01,Membuka giliran kerja,1
+P06,Tes akhir,02,Membagi tugas,0
+P06,Tes akhir,03,Memberi umpan balik,1
+P06,Tes akhir,04,Menegur soal keselamatan,1
+P06,Tes akhir,05,Menengahi perselisihan,1
+P06,Tes akhir,06,Membaca angka harian,1
+P06,Tes akhir,07,Mencari penyebab,1
+P06,Tes akhir,08,Melatih anggota baru,1
+P06,Tes akhir,09,Melapor kepada atasan,1
+P06,Tes akhir,10,Menjaga perbaikan,1
+P07,Tes akhir,01,Membuka giliran kerja,1
+P07,Tes akhir,02,Membagi tugas,1
+P07,Tes akhir,03,Memberi umpan balik,0
+P07,Tes akhir,04,Menegur soal keselamatan,1
+P07,Tes akhir,05,Menengahi perselisihan,1
+P07,Tes akhir,06,Membaca angka harian,1
+P07,Tes akhir,07,Mencari penyebab,0
+P07,Tes akhir,08,Melatih anggota baru,0
+P07,Tes akhir,09,Melapor kepada atasan,1
+P07,Tes akhir,10,Menjaga perbaikan,1
+P08,Tes akhir,01,Membuka giliran kerja,1
+P08,Tes akhir,02,Membagi tugas,0
+P08,Tes akhir,03,Memberi umpan balik,1
+P08,Tes akhir,04,Menegur soal keselamatan,1
+P08,Tes akhir,05,Menengahi perselisihan,1
+P08,Tes akhir,06,Membaca angka harian,1
+P08,Tes akhir,07,Mencari penyebab,1
+P08,Tes akhir,08,Melatih anggota baru,0
+P08,Tes akhir,09,Melapor kepada atasan,1
+P08,Tes akhir,10,Menjaga perbaikan,1
+P09,Tes akhir,01,Membuka giliran kerja,1
+P09,Tes akhir,02,Membagi tugas,0
+P09,Tes akhir,03,Memberi umpan balik,1
+P09,Tes akhir,04,Menegur soal keselamatan,1
+P09,Tes akhir,05,Menengahi perselisihan,1
+P09,Tes akhir,06,Membaca angka harian,1
+P09,Tes akhir,07,Mencari penyebab,1
+P09,Tes akhir,08,Melatih anggota baru,1
+P09,Tes akhir,09,Melapor kepada atasan,1
+P09,Tes akhir,10,Menjaga perbaikan,1
+P10,Tes akhir,01,Membuka giliran kerja,0
+P10,Tes akhir,02,Membagi tugas,1
+P10,Tes akhir,03,Memberi umpan balik,1
+P10,Tes akhir,04,Menegur soal keselamatan,1
+P10,Tes akhir,05,Menengahi perselisihan,1
+P10,Tes akhir,06,Membaca angka harian,0
+P10,Tes akhir,07,Mencari penyebab,1
+P10,Tes akhir,08,Melatih anggota baru,0
+P10,Tes akhir,09,Melapor kepada atasan,1
+P10,Tes akhir,10,Menjaga perbaikan,0
+P11,Tes akhir,01,Membuka giliran kerja,1
+P11,Tes akhir,02,Membagi tugas,0
+P11,Tes akhir,03,Memberi umpan balik,1
+P11,Tes akhir,04,Menegur soal keselamatan,0
+P11,Tes akhir,05,Menengahi perselisihan,1
+P11,Tes akhir,06,Membaca angka harian,0
+P11,Tes akhir,07,Mencari penyebab,0
+P11,Tes akhir,08,Melatih anggota baru,0
+P11,Tes akhir,09,Melapor kepada atasan,1
+P11,Tes akhir,10,Menjaga perbaikan,1
+P12,Tes akhir,01,Membuka giliran kerja,1
+P12,Tes akhir,02,Membagi tugas,1
+P12,Tes akhir,03,Memberi umpan balik,1
+P12,Tes akhir,04,Menegur soal keselamatan,1
+P12,Tes akhir,05,Menengahi perselisihan,1
+P12,Tes akhir,06,Membaca angka harian,1
+P12,Tes akhir,07,Mencari penyebab,1
+P12,Tes akhir,08,Melatih anggota baru,1
+P12,Tes akhir,09,Melapor kepada atasan,1
+P12,Tes akhir,10,Menjaga perbaikan,1
+P13,Tes akhir,01,Membuka giliran kerja,1
+P13,Tes akhir,02,Membagi tugas,1
+P13,Tes akhir,03,Memberi umpan balik,1
+P13,Tes akhir,04,Menegur soal keselamatan,1
+P13,Tes akhir,05,Menengahi perselisihan,0
+P13,Tes akhir,06,Membaca angka harian,0
+P13,Tes akhir,07,Mencari penyebab,1
+P13,Tes akhir,08,Melatih anggota baru,0
+P13,Tes akhir,09,Melapor kepada atasan,1
+P13,Tes akhir,10,Menjaga perbaikan,0
+P14,Tes akhir,01,Membuka giliran kerja,1
+P14,Tes akhir,02,Membagi tugas,1
+P14,Tes akhir,03,Memberi umpan balik,0
+P14,Tes akhir,04,Menegur soal keselamatan,1
+P14,Tes akhir,05,Menengahi perselisihan,1
+P14,Tes akhir,06,Membaca angka harian,1
+P14,Tes akhir,07,Mencari penyebab,1
+P14,Tes akhir,08,Melatih anggota baru,1
+P14,Tes akhir,09,Melapor kepada atasan,1
+P14,Tes akhir,10,Menjaga perbaikan,1
+P15,Tes akhir,01,Membuka giliran kerja,1
+P15,Tes akhir,02,Membagi tugas,0
+P15,Tes akhir,03,Memberi umpan balik,0
+P15,Tes akhir,04,Menegur soal keselamatan,0
+P15,Tes akhir,05,Menengahi perselisihan,1
+P15,Tes akhir,06,Membaca angka harian,1
+P15,Tes akhir,07,Mencari penyebab,1
+P15,Tes akhir,08,Melatih anggota baru,1
+P15,Tes akhir,09,Melapor kepada atasan,0
+P15,Tes akhir,10,Menjaga perbaikan,1
+P16,Tes akhir,01,Membuka giliran kerja,1
+P16,Tes akhir,02,Membagi tugas,0
+P16,Tes akhir,03,Memberi umpan balik,1
+P16,Tes akhir,04,Menegur soal keselamatan,1
+P16,Tes akhir,05,Menengahi perselisihan,1
+P16,Tes akhir,06,Membaca angka harian,1
+P16,Tes akhir,07,Mencari penyebab,1
+P16,Tes akhir,08,Melatih anggota baru,1
+P16,Tes akhir,09,Melapor kepada atasan,1
+P16,Tes akhir,10,Menjaga perbaikan,1
+P17,Tes akhir,01,Membuka giliran kerja,1
+P17,Tes akhir,02,Membagi tugas,1
+P17,Tes akhir,03,Memberi umpan balik,1
+P17,Tes akhir,04,Menegur soal keselamatan,1
+P17,Tes akhir,05,Menengahi perselisihan,1
+P17,Tes akhir,06,Membaca angka harian,1
+P17,Tes akhir,07,Mencari penyebab,1
+P17,Tes akhir,08,Melatih anggota baru,1
+P17,Tes akhir,09,Melapor kepada atasan,1
+P17,Tes akhir,10,Menjaga perbaikan,0
+P18,Tes akhir,01,Membuka giliran kerja,1
+P18,Tes akhir,02,Membagi tugas,0
+P18,Tes akhir,03,Memberi umpan balik,1
+P18,Tes akhir,04,Menegur soal keselamatan,1
+P18,Tes akhir,05,Menengahi perselisihan,1
+P18,Tes akhir,06,Membaca angka harian,1
+P18,Tes akhir,07,Mencari penyebab,1
+P18,Tes akhir,08,Melatih anggota baru,1
+P18,Tes akhir,09,Melapor kepada atasan,1
+P18,Tes akhir,10,Menjaga perbaikan,1
+P19,Tes akhir,01,Membuka giliran kerja,1
+P19,Tes akhir,02,Membagi tugas,0
+P19,Tes akhir,03,Memberi umpan balik,1
+P19,Tes akhir,04,Menegur soal keselamatan,1
+P19,Tes akhir,05,Menengahi perselisihan,0
+P19,Tes akhir,06,Membaca angka harian,1
+P19,Tes akhir,07,Mencari penyebab,1
+P19,Tes akhir,08,Melatih anggota baru,1
+P19,Tes akhir,09,Melapor kepada atasan,1
+P19,Tes akhir,10,Menjaga perbaikan,1
+P20,Tes akhir,01,Membuka giliran kerja,1
+P20,Tes akhir,02,Membagi tugas,0
+P20,Tes akhir,03,Memberi umpan balik,0
+P20,Tes akhir,04,Menegur soal keselamatan,1
+P20,Tes akhir,05,Menengahi perselisihan,1
+P20,Tes akhir,06,Membaca angka harian,1
+P20,Tes akhir,07,Mencari penyebab,1
+P20,Tes akhir,08,Melatih anggota baru,0
+P20,Tes akhir,09,Melapor kepada atasan,1
+P20,Tes akhir,10,Menjaga perbaikan,0
+P21,Tes akhir,01,Membuka giliran kerja,1
+P21,Tes akhir,02,Membagi tugas,0
+P21,Tes akhir,03,Memberi umpan balik,1
+P21,Tes akhir,04,Menegur soal keselamatan,1
+P21,Tes akhir,05,Menengahi perselisihan,1
+P21,Tes akhir,06,Membaca angka harian,1
+P21,Tes akhir,07,Mencari penyebab,0
+P21,Tes akhir,08,Melatih anggota baru,1
+P21,Tes akhir,09,Melapor kepada atasan,1
+P21,Tes akhir,10,Menjaga perbaikan,0
+P22,Tes akhir,01,Membuka giliran kerja,1
+P22,Tes akhir,02,Membagi tugas,0
+P22,Tes akhir,03,Memberi umpan balik,1
+P22,Tes akhir,04,Menegur soal keselamatan,1
+P22,Tes akhir,05,Menengahi perselisihan,1
+P22,Tes akhir,06,Membaca angka harian,1
+P22,Tes akhir,07,Mencari penyebab,1
+P22,Tes akhir,08,Melatih anggota baru,1
+P22,Tes akhir,09,Melapor kepada atasan,1
+P22,Tes akhir,10,Menjaga perbaikan,1
+P23,Tes akhir,01,Membuka giliran kerja,1
+P23,Tes akhir,02,Membagi tugas,1
+P23,Tes akhir,03,Memberi umpan balik,1
+P23,Tes akhir,04,Menegur soal keselamatan,1
+P23,Tes akhir,05,Menengahi perselisihan,1
+P23,Tes akhir,06,Membaca angka harian,1
+P23,Tes akhir,07,Mencari penyebab,1
+P23,Tes akhir,08,Melatih anggota baru,1
+P23,Tes akhir,09,Melapor kepada atasan,1
+P23,Tes akhir,10,Menjaga perbaikan,0
+P24,Tes akhir,01,Membuka giliran kerja,0
+P24,Tes akhir,02,Membagi tugas,0
+P24,Tes akhir,03,Memberi umpan balik,0
+P24,Tes akhir,04,Menegur soal keselamatan,1
+P24,Tes akhir,05,Menengahi perselisihan,0
+P24,Tes akhir,06,Membaca angka harian,1
+P24,Tes akhir,07,Mencari penyebab,0
+P24,Tes akhir,08,Melatih anggota baru,1
+P24,Tes akhir,09,Melapor kepada atasan,1
+P24,Tes akhir,10,Menjaga perbaikan,1
+P25,Tes akhir,01,Membuka giliran kerja,1
+P25,Tes akhir,02,Membagi tugas,0
+P25,Tes akhir,03,Memberi umpan balik,1
+P25,Tes akhir,04,Menegur soal keselamatan,1
+P25,Tes akhir,05,Menengahi perselisihan,1
+P25,Tes akhir,06,Membaca angka harian,1
+P25,Tes akhir,07,Mencari penyebab,1
+P25,Tes akhir,08,Melatih anggota baru,1
+P25,Tes akhir,09,Melapor kepada atasan,1
+P25,Tes akhir,10,Menjaga perbaikan,1
+P26,Tes akhir,01,Membuka giliran kerja,1
+P26,Tes akhir,02,Membagi tugas,0
+P26,Tes akhir,03,Memberi umpan balik,1
+P26,Tes akhir,04,Menegur soal keselamatan,1
+P26,Tes akhir,05,Menengahi perselisihan,1
+P26,Tes akhir,06,Membaca angka harian,1
+P26,Tes akhir,07,Mencari penyebab,1
+P26,Tes akhir,08,Melatih anggota baru,1
+P26,Tes akhir,09,Melapor kepada atasan,1
+P26,Tes akhir,10,Menjaga perbaikan,0
+P27,Tes akhir,01,Membuka giliran kerja,1
+P27,Tes akhir,02,Membagi tugas,1
+P27,Tes akhir,03,Memberi umpan balik,0
+P27,Tes akhir,04,Menegur soal keselamatan,1
+P27,Tes akhir,05,Menengahi perselisihan,1
+P27,Tes akhir,06,Membaca angka harian,1
+P27,Tes akhir,07,Mencari penyebab,1
+P27,Tes akhir,08,Melatih anggota baru,1
+P27,Tes akhir,09,Melapor kepada atasan,1
+P27,Tes akhir,10,Menjaga perbaikan,1
+P28,Tes akhir,01,Membuka giliran kerja,1
+P28,Tes akhir,02,Membagi tugas,1
+P28,Tes akhir,03,Memberi umpan balik,1
+P28,Tes akhir,04,Menegur soal keselamatan,1
+P28,Tes akhir,05,Menengahi perselisihan,1
+P28,Tes akhir,06,Membaca angka harian,0
+P28,Tes akhir,07,Mencari penyebab,1
+P28,Tes akhir,08,Melatih anggota baru,0
+P28,Tes akhir,09,Melapor kepada atasan,1
+P28,Tes akhir,10,Menjaga perbaikan,0
+P29,Tes akhir,01,Membuka giliran kerja,1
+P29,Tes akhir,02,Membagi tugas,1
+P29,Tes akhir,03,Memberi umpan balik,0
+P29,Tes akhir,04,Menegur soal keselamatan,1
+P29,Tes akhir,05,Menengahi perselisihan,0
+P29,Tes akhir,06,Membaca angka harian,1
+P29,Tes akhir,07,Mencari penyebab,1
+P29,Tes akhir,08,Melatih anggota baru,1
+P29,Tes akhir,09,Melapor kepada atasan,1
+P29,Tes akhir,10,Menjaga perbaikan,1
+P30,Tes akhir,01,Membuka giliran kerja,0
+P30,Tes akhir,02,Membagi tugas,0
+P30,Tes akhir,03,Memberi umpan balik,1
+P30,Tes akhir,04,Menegur soal keselamatan,1
+P30,Tes akhir,05,Menengahi perselisihan,1
+P30,Tes akhir,06,Membaca angka harian,1
+P30,Tes akhir,07,Mencari penyebab,1
+P30,Tes akhir,08,Melatih anggota baru,1
+P30,Tes akhir,09,Melapor kepada atasan,0
+P30,Tes akhir,10,Menjaga perbaikan,1
